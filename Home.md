@@ -5,12 +5,15 @@ This project aims to compare both the performance increase and health effects of
 Note: We recommend reading through the glossary of terms first to familiarize yourself with any terms that are do not understand.
 
 ## Introduction
-### Motivation: Car enthusiasts are always looking for ways to push their cars to the limits, but often the only way to measure any change in power is by “feeling” the acceleration while driving. This can only be so accurate because it relies on the driver’s personal observations. They can try and record their speed, but this is not only dangerous to do while driving, but also requires compiling all the videos and counting frame by frame to see changes in speed. Another option is to take the car to get a “Dyno” which is when you put the car on a big machine that measures the power output. This is very accurate, however will usually cost over $500.
+### Motivation
+Car enthusiasts are always looking for ways to push their cars to the limits, but often the only way to measure any change in power is by “feeling” the acceleration while driving. This can only be so accurate because it relies on the driver’s personal observations. They can try and record their speed, but this is not only dangerous to do while driving, but also requires compiling all the videos and counting frame by frame to see changes in speed. Another option is to take the car to get a “Dyno” which is when you put the car on a big machine that measures the power output. This is very accurate, however will usually cost over $500.
 Another problem that car enthusiasts run into is measuring the health of their engine. Since they are pushing the car to its limits, it is often crucial to keep track of what is happening in the engine to make sure nothing goes wrong. Also, when modifying parts of the engine, they want to make sure they do not break another part of it.  
-### Goal: The goal of this project will be to determine which modification will provide the
+### Goal
+The goal of this project will be to determine which modification will provide the
 best increase of speed for a 2002-2005 Subaru WRX, while ensuring the car stays
 within ideal ranges for a number of specifications.
-### Scope: This project will run multiple tests on each of the following modifications:
+### Scope
+This project will run multiple tests on each of the following modifications:
 * Intake cleaning (seafoam)
 * Weight reduction in Car
 * 91 vs 93 octane (higher quality fuel)
@@ -52,7 +55,8 @@ Wrangle speed data: We need to filter the data so that we can isolate pulls. Thi
 
  
 ## Solution Approach
-### Measurements: To measure the speed of the car, the Accessport will take a reading of the engine speed about every half second. This means we will have the speed of the engine over time, and since the speed of the engine is directly connected to the speed of the transmission in a manual car, this means we essentially have the speed of the car vs time. 
+### Measurements
+To measure the speed of the car, the Accessport will take a reading of the engine speed about every half second. This means we will have the speed of the engine over time, and since the speed of the engine is directly connected to the speed of the transmission in a manual car, this means we essentially have the speed of the car vs time. 
 The engine health data will be collected in the same way, as values for each parameter with respect to time. They can then be graphed over time to see how they were affected throughout the pull.
 The data will be recorded and collected by the Accessport while driving, and then later uploaded to a laptop. Below is a screenshot that shows a brief preview of what the dataset looks like. 
  
@@ -61,7 +65,8 @@ The data will be recorded and collected by the Accessport while driving, and the
 
 This specific csv was logged from the car at slow driving speeds. The first header row shows the labels of all the parameters that are being monitored, and each row is a recording of all the parameters. 
 
-## Algorithms: To process the data, we will read in the csv and store every row in a DataFrame. This will make it easier to store, modify, and access the data because it will be stored with columns as features and rows as values in time. 
+### Algorithms
+To process the data, we will read in the csv and store every row in a DataFrame. This will make it easier to store, modify, and access the data because it will be stored with columns as features and rows as values in time. 
 One algorithm that needs to be implemented will be filtering out the data such that we can see just the pull. This will be done by finding when a pull started and ended, and then selecting those rows. To find when a pull started and ended, we decided to look at the “Throttle Position” parameter in the dataset. This provides the most accurate start and end time, because it is when the car’s pedal is fully depressed into the ground. The outline of the algorithm is as follows:
 `	For each row in Dataframe:`
 	`start ← first instance of Throttle Position==100`
