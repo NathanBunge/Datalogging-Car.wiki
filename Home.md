@@ -75,11 +75,8 @@ To process the data, we will read in the csv and store every row in a DataFrame.
 One algorithm that needs to be implemented will be filtering out the data such that we can see just the pull. This will be done by finding when a pull started and ended, and then selecting those rows. To find when a pull started and ended, we decided to look at the “Throttle Position” parameter in the dataset. This provides the most accurate start and end time, because it is when the car’s pedal is fully depressed into the ground. The outline of the algorithm is as follows:
 
     For each row in Dataframe:
-
         start ← first instance of Throttle Position==100
-
         End← iterate from start until Throttle Position<100:
-
         Pulls ←Filter rows where start<rows<end`
 
 We can then store all the pull DataFrames in a pull array:
@@ -124,22 +121,31 @@ Actual screenshots of the graphs that were produced will be shown in later secti
 ## Results 
 Below are screenshots of the graphs created. These are also available as online, interactive graphs upon running the code.
 
-Speed Graphs:
+### Speed Graphs
 Graph 1: Graph of all data before any wrangling or processing
  
+![newplot(12)](https://user-images.githubusercontent.com/98134590/212399886-552a7e96-4b0b-4635-a5f9-4bc04eb5489b.png)
+
 Graph 2: Graph of all data after filtering out pulls and centering it at 0 seconds
  
+![newplot(14)](https://user-images.githubusercontent.com/98134590/212399925-57f5e78b-0ec5-46dc-b765-063608e1b2f4.png)
+
 Graph 3: Graph of all data after centering both time and RPM
  
+![newplot(15)](https://user-images.githubusercontent.com/98134590/212399959-dd60098f-639f-49bd-b49d-ff05f3cb5df7.png)
+
 
 Graph 4: Same graph but adding start and end lines to indicate start and end of test pull
  
+![newplot(4)](https://user-images.githubusercontent.com/98134590/212400043-73f99805-91fb-4cc4-8bdd-bbbb51449f55.png)
 
 
 
 
 Graph 5: Final averaged graph of dataset 1 and dataset 2.
  
+![newplot(5)](https://user-images.githubusercontent.com/98134590/212400151-d157ffd3-c598-4356-8fff-e7f3fdc26437.png)
+
 
 Graph 6: Rolling averages of raw data
  
@@ -153,26 +159,32 @@ Graph 7: Rolling averages of pulls
 Graph 8: Rolling averages of 2 datasets
  
  
-Health Monitoring Graphs:
+### Health Monitoring Graphs
 Graph 9: Ideal values for Boost
  
+![newplot(8)](https://user-images.githubusercontent.com/98134590/212400504-b9f7483d-d29f-4701-9484-c4d3728fbca6.png)
+
 
 Graph 10: Ideal values for Feedback Knock (0 is best)
  
 
 Graph 11: Ideal Air/Fuel Ratio learning numbers (0 is best)
  
+![newplot(6)](https://user-images.githubusercontent.com/98134590/212401063-0b50791f-d592-4341-8008-2e1a4ab1027b.png)
+
 
 Graph 12: Ideal Boost Error (0 is best)
  
+![newplot(11)](https://user-images.githubusercontent.com/98134590/212401301-acde7c98-b339-4edf-a86f-bd7646a11001.png)
 
 
 
 Graph 13: Ideal DAM – Dynamic Additive Multiplier (16 is best)
-  
+
+
 
 Graph 14:  Ignition Timing
- 
+ ![newplot(10)](https://user-images.githubusercontent.com/98134590/212401342-a1ce38f2-3360-4646-ad95-c16b9c5c0e26.png)
 
 Speed Analysis Conclusion: The main graph to reference for speed analysis is graph number 5. This is the graph that plots the averages for dataset 1 and 2, the main modification groupings that we are comparing. The graph clearly shows that dataset 2, or the Advanced timing group preformed better then dataset 1, aka the delayed timing group.
 This supports our hypothesis that advancing the ignition timing of the engine will increase the speed at which the car accelerates. 
