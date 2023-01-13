@@ -74,7 +74,8 @@ This specific csv was logged from the car at slow driving speeds. The first head
 To process the data, we will read in the csv and store every row in a DataFrame. This will make it easier to store, modify, and access the data because it will be stored with columns as features and rows as values in time. 
 One algorithm that needs to be implemented will be filtering out the data such that we can see just the pull. This will be done by finding when a pull started and ended, and then selecting those rows. To find when a pull started and ended, we decided to look at the “Throttle Position” parameter in the dataset. This provides the most accurate start and end time, because it is when the car’s pedal is fully depressed into the ground. The outline of the algorithm is as follows:
 
-`For each row in Dataframe:
+`
+For each row in Dataframe:
 
      start ← first instance of Throttle Position==100
 
@@ -106,7 +107,8 @@ Then, we can average the data, as well as dividing it up into an array for each 
 `	For i in numberOfModification`
 	`ipull←pulls[Number= i].groupby(points).mean() `
 	`ave_pulls.append(ipull)`
-### Models: Once the data is recorded and processed, it is ready to be graphed so that users can easily see which modification provided the best improvement in speed. We will graph this by plotting the average pulls with respect to time. 
+### Models
+Once the data is recorded and processed, it is ready to be graphed so that users can easily see which modification provided the best improvement in speed. We will graph this by plotting the average pulls with respect to time. 
 All the health graphs will be plotted as well. Since they are part of the same DataFrame as the RPM data, they have all already been recorded, pre-processed, and averaged. Making a model is as simple as plotting that feature vs time. 
 Actual screenshots of the graphs that were produced will be shown in later sections. 
 
