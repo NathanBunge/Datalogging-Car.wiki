@@ -74,13 +74,14 @@ This specific csv was logged from the car at slow driving speeds. The first head
 To process the data, we will read in the csv and store every row in a DataFrame. This will make it easier to store, modify, and access the data because it will be stored with columns as features and rows as values in time. 
 One algorithm that needs to be implemented will be filtering out the data such that we can see just the pull. This will be done by finding when a pull started and ended, and then selecting those rows. To find when a pull started and ended, we decided to look at the “Throttle Position” parameter in the dataset. This provides the most accurate start and end time, because it is when the car’s pedal is fully depressed into the ground. The outline of the algorithm is as follows:
 
-`For each row in Dataframe:
+`    
+    For each row in Dataframe:
 
-start ← first instance of Throttle Position==100
+    start ← first instance of Throttle Position==100
 
-End← iterate from start until Throttle Position<100:
+    End← iterate from start until Throttle Position<100:
 
-Pulls ←Filter rows where start<rows<end`
+    Pulls ←Filter rows where start<rows<end`
 
 We can then store all the pull DataFrames in a pull array:
 `	For each pull:`
