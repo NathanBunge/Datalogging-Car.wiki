@@ -226,27 +226,28 @@ The only change we would make to this project would be more data. With more modi
 Another insight we gained from this project is that the current car is not making the mount of boost that it is supposed to be making at high RPM speeds. This is something of concern for the health of the car and will be investigated further.
 
 
+## Sources Used
+* Cobb tuning documentation –https://cobbtuning.atlassian.net/wiki/spaces/PRS/pages/71991532/Map+Notes+for+2002-2005+WRX 
+* Cobb datalogging documentation –https://www.cobbtuning.com/subaru-data-logging-overview/ 
+* Pandas Library and documentation- https://pandas.pydata.org/ 
+* Plotly Library and documentation - https://plotly.com/ 
 
+## Glossary of Terms 
+**Accessport**: A device used to communicate with both a car’s ECU and a laptop. Plugs into the car via OBD-2 port, and into the laptop via USB.
 
+**Datalog**: The raw data that the Accessport records while driving.
 
+**Pull**: Action of driving a car at full throttle - when the car is accelerating as fast is it can. In this project, “pull” is also used to describe the subset of data from a datalog when the car is doing a pull.
 
+**WRX**: A car that was used for the testing. Stands for World Rally Experimental. 
 
+**Ignition Timing**: The setting which tells the computer when to trigger the spark plugs in the engine. Higher value means sooner timing, so spark plugs firing earlier.
 
-Sources Used
-Cobb tuning documentation –https://cobbtuning.atlassian.net/wiki/spaces/PRS/pages/71991532/Map+Notes+for+2002-2005+WRX 
-Cobb datalogging documentation –https://www.cobbtuning.com/subaru-data-logging-overview/ 
-Pandas Library and documentation- https://pandas.pydata.org/ 
-Plotly Library and documentation - https://plotly.com/ 
+**ECU**: Electronic Computer Unit. This is the “brains” of a computer, it tells the engine how to run.
 
-Glossary of Terms 
-Accessport: A device used to communicate with both a car’s ECU and a laptop. Plugs into the car via OBD-2 port, and into the laptop via USB.
-Datalog: The raw data that the Accessport records while driving.
-Pull: Action of driving a car at full throttle - when the car is accelerating as fast is it can. In this project, “pull” is also used to describe the subset of data from a datalog when the car is doing a pull.
-WRX: A car that was used for the testing. Stands for World Rally Experimental. 
-Ignition Timing: The setting which tells the computer when to trigger the spark plugs in the engine. Higher value means sooner timing, so spark plugs firing earlier.
-ECU: Electronic Computer Unit. This is the “brains” of a computer, it tells the engine how to run.
-OBD-2: A plug in that goes to the car’s ECU. It is like a USB port but for cars.
-RPM: Number of Rotations per Minute. This measures how fast an engine is spinning.
+**OBD-2**: A plug in that goes to the car’s ECU. It is like a USB port but for cars.
+
+**RPM**: Number of Rotations per Minute. This measures how fast an engine is spinning.
 
 
 
