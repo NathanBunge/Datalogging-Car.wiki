@@ -19,6 +19,7 @@ This project will run multiple tests on each of the following modifications:
 * 91 vs 93 octane (higher quality fuel)
 * Ignition Timing (delayed vs advanced)
 * Lightweight pulley (reduces weight on spinning engine component and thus reduces necessary force to start/run engine)
+
 Each modification will be added to the car, and at least 5 test runs will be made
 after installation. The test run will consist of a Wide Open Throttle “pull” (full
 acceleration) in third gear from the same spot on the road. An “Accessport” will be
@@ -26,23 +27,22 @@ plugged into the car’s OBD2 port to monitor multiple parameters listed below. 
 give us enough data to determine which is the best.
 This project will monitor each of the following parameters:
  
-* ● A/F Learning
-* ● A/F ratio
-* ● Boost
-* ● Calculated Load
-* ● Comm Fuel Final
-* ● DAM
-* ● Feedback Knock
-* ● Fine Knock Learn
-* ● Ignition Timing
-* ● Intake Temp
-* ● MAF, MAF Volts
-* ● RPM
-* ● TD Boost Error
-* ● Throttle Position
-* ● Vehicle Speed
-* ● Wastegate Duty 
-
+* A/F Learning
+* A/F ratio
+* Boost
+* Calculated Load
+* Comm Fuel Final
+* DAM
+* Feedback Knock
+* Fine Knock Learn
+* Ignition Timing
+* Intake Temp
+* MAF, MAF Volts
+* RPM
+* TD Boost Error
+* Throttle Position
+* Vehicle Speed
+* Wastegate Duty 
 
 ## Problem definitions
 **Record speed of car**: We need to find a way to accurately measure the speed of the car and save the data. This is important because just “feeling” the speed of the car is not accurate enough to compare speed changes.
