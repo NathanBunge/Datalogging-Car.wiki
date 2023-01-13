@@ -74,18 +74,6 @@ This specific csv was logged from the car at slow driving speeds. The first head
 To process the data, we will read in the csv and store every row in a DataFrame. This will make it easier to store, modify, and access the data because it will be stored with columns as features and rows as values in time. 
 One algorithm that needs to be implemented will be filtering out the data such that we can see just the pull. This will be done by finding when a pull started and ended, and then selecting those rows. To find when a pull started and ended, we decided to look at the “Throttle Position” parameter in the dataset. This provides the most accurate start and end time, because it is when the car’s pedal is fully depressed into the ground. The outline of the algorithm is as follows:
 
-Start an indented code block following a paragraph with a blank line and at least four spaces of indentation:
-
-    This is a code block.
-
-    Blank lines between indented lines do not end the code block.
-
-    Here is some HTML:
-        <div class="footer">
-            © 2009—2017 JetBrains · All rights reserved
-        </div>
-This line of text is not indented. It ends the code block and starts a new paragraph.
-
     For each row in Dataframe:
 
         start ← first instance of Throttle Position==100
@@ -95,29 +83,38 @@ This line of text is not indented. It ends the code block and starts a new parag
         Pulls ←Filter rows where start<rows<end`
 
 We can then store all the pull DataFrames in a pull array:
-`	For each pull:`
-	`pullArray.append(pull)`
+    For each pull:
+        pullArray.append(pull)
+
 Another algorithm will be to center the data such that the pulls are start at the same time. This is necessary because each dataset starts at 0 seconds, and the pulls happen at different times. So each pull’s time values will start at different seconds. For example, one pull might go from 5 to 8 seconds in the dataset, and another could go from 13 to 16 seconds, and another could go from 6 to 9 seconds. The pseudocode for this algorithm is as follows:
-`	For each pull in pullArray`
-	`startTime←pull[0]`
-	`For each row  in pull:`
-	`row[Time]=row[Time]-startTime`
+
+    For each pull in pullArray
+        startTime←pull[0]
+        For each row  in pull:
+        row[Time]=row[Time]-startTime
+
 We have to do the same for the RPM axis as well, because not all pulls started at the exact same RPM. We have to do this because if one pull started at 2800 RPM instead of 2500 RPM, it will reach it’s peak RPM sooner, making it look like it went faster. In reality, it just had a “head start” of sorts. You can think of a 100-meter race, where some participants started 10 meters ahead of everyone else. They all finished at the finish line, but the runners that had a head start finished sooner (obviously). What we are doing with the dataset would be as if we recorded the time it took the regular runners took to get to 10 meters before the finish line, and then compared that to the total time it took the head start runners to finish normally. This makes the race a 90-meter race, but a more even comparison to the runners.  The pseudocode for this algorithm is as follows:
-`	For each pull in pullArray`
-	`startRPM←pull[0]`
-	`For each row  in pull:`
-	`row[RPM]=row[RPM]-startRPM`
+
+    For each pull in pullArray
+        startRPM←pull[0]
+        For each row  in pull:
+        row[RPM]=row[RPM]-startRPM
+
 The last algorithm involves averaging the pulls so that we have a single pull for each modification. We need to do this because each modification had multiple “trials” in order to make the data and experiment as accurate as possible. There are many uncontrollable factors such as wind, road conditions, and perfect throttle timing that can affect the pull. Therefore, we decided to run multiple trials for each modification and average the values. 
 Before averaging however, we must group the data according to which modification the dataset was taken from. The sudo code for that algorithm is below:
 Note: This assumes that the datasets are organized numerically with each modification being a group up to 10, and each modification starts as a factor of 10. I.e. First mod would be datasets 10,11,12,13, and the second modification would be datasets of 20,21…27. 
-`	For i in numberOfModification`
-	`For each pull in pullArray`
-	`if pull[Number]<(i*10)) `
-	`pull[Number]=i`
+
+    For i in numberOfModification
+        For each pull in pullArray
+        if pull[Number]<(i*10)) 
+        pull[Number]=i
+
 Then, we can average the data, as well as dividing it up into an array for each modification.
-`	For i in numberOfModification`
-	`ipull←pulls[Number= i].groupby(points).mean() `
-	`ave_pulls.append(ipull)`
+
+    For i in numberOfModification
+        ipull←pulls[Number= i].groupby(points).mean() `
+        ave_pulls.append(ipull)
+
 ### Models
 Once the data is recorded and processed, it is ready to be graphed so that users can easily see which modification provided the best improvement in speed. We will graph this by plotting the average pulls with respect to time. 
 All the health graphs will be plotted as well. Since they are part of the same DataFrame as the RPM data, they have all already been recorded, pre-processed, and averaged. Making a model is as simple as plotting that feature vs time. 
