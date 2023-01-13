@@ -46,11 +46,16 @@ This project will monitor each of the following parameters:
 
 ## Problem definitions
 **Record speed of car**: We need to find a way to accurately measure the speed of the car and save the data. This is important because just “feeling” the speed of the car is not accurate enough to compare speed changes.
+
 **Record health of car**: We need to find a way to accurately measure the parameters listed earlier so that we can ensure that none of the modifications are harming the car or engine in any way.
+
 **Download data**: We need to download the speed and health data that we recorded so that we can use it in our program. 
 Wrangle speed data: We need to filter the data so that we can isolate pulls. This is important because we need to gauge pulls to compare the speed increase of the car
+
 **Wrangle health data**: We need to process the health data and compare it to ideal ranges. This is so we can see if the car is healthy.
+
 **Graph Speed data**: We need to graph our wrangled data to make it easy to see which modification affect the speed the most
+
 **Graph Health Data**: We need to graph the health data vs the ideal ranges to be able to easily see if and when the car is not functioning properly. 
 
  
@@ -68,10 +73,11 @@ This specific csv was logged from the car at slow driving speeds. The first head
 ### Algorithms
 To process the data, we will read in the csv and store every row in a DataFrame. This will make it easier to store, modify, and access the data because it will be stored with columns as features and rows as values in time. 
 One algorithm that needs to be implemented will be filtering out the data such that we can see just the pull. This will be done by finding when a pull started and ended, and then selecting those rows. To find when a pull started and ended, we decided to look at the “Throttle Position” parameter in the dataset. This provides the most accurate start and end time, because it is when the car’s pedal is fully depressed into the ground. The outline of the algorithm is as follows:
-`	For each row in Dataframe:`
-	`start ← first instance of Throttle Position==100`
-	`End← iterate from start until Throttle Position<100:`
-	`Pulls ←Filter rows where start<rows<end`
+
+`For each row in Dataframe:
+     start ← first instance of Throttle Position==100
+     End← iterate from start until Throttle Position<100:
+     Pulls ←Filter rows where start<rows<end`
 
 We can then store all the pull DataFrames in a pull array:
 `	For each pull:`
