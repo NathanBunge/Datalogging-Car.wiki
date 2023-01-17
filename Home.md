@@ -149,15 +149,16 @@ Graph 5: Final averaged graph of dataset 1 and dataset 2.
 
 Graph 6: Rolling averages of raw data
  
-
-
+![newplot(16)](https://user-images.githubusercontent.com/98134590/212782508-19f68c59-c804-44d4-b1e2-fa3ca5e3639c.png)
 
 
 Graph 7: Rolling averages of pulls
  
+![newplot(17)](https://user-images.githubusercontent.com/98134590/212782518-8191929b-4eee-48de-a7f8-427066748a89.png)
+
 
 Graph 8: Rolling averages of 2 datasets
- 
+![newplot(18)](https://user-images.githubusercontent.com/98134590/212782529-057fb9b2-3f13-4ba1-8316-b2e41d2e6d25.png)
  
 ### Health Monitoring Graphs
 Graph 9: Ideal values for Boost
@@ -167,6 +168,8 @@ Graph 9: Ideal values for Boost
 
 Graph 10: Ideal values for Feedback Knock (0 is best)
  
+![newplot(19)](https://user-images.githubusercontent.com/98134590/212782550-488a5de5-5737-49c9-91f3-3513f596f803.png)
+
 
 Graph 11: Ideal Air/Fuel Ratio learning numbers (0 is best)
  
@@ -180,6 +183,7 @@ Graph 12: Ideal Boost Error (0 is best)
 
 
 Graph 13: Ideal DAM – Dynamic Additive Multiplier (16 is best)
+![newplot(20)](https://user-images.githubusercontent.com/98134590/212782559-cf6318cc-e81c-4934-bc1d-d2104d9ea654.png)
 
 
 
