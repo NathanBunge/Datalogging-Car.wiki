@@ -163,7 +163,8 @@ Graph 8: Rolling averages of 2 datasets
 ### Health Monitoring Graphs
 Graph 9: Ideal values for Boost
  
-![newplot(8)](https://user-images.githubusercontent.com/98134590/212400504-b9f7483d-d29f-4701-9484-c4d3728fbca6.png)
+![newplot(24)](https://user-images.githubusercontent.com/98134590/212782654-c094cdf6-7298-4b76-8e40-9d3c06a91739.png)
+
 
 
 Graph 10: Ideal values for Feedback Knock (0 is best)
@@ -172,14 +173,11 @@ Graph 10: Ideal values for Feedback Knock (0 is best)
 
 
 Graph 11: Ideal Air/Fuel Ratio learning numbers (0 is best)
- 
-![newplot(6)](https://user-images.githubusercontent.com/98134590/212401063-0b50791f-d592-4341-8008-2e1a4ab1027b.png)
-
+![newplot(25)](https://user-images.githubusercontent.com/98134590/212782682-18435b9b-702c-486b-80a5-6b7a95d2caed.png)
 
 Graph 12: Ideal Boost Error (0 is best)
  
-![newplot(11)](https://user-images.githubusercontent.com/98134590/212401301-acde7c98-b339-4edf-a86f-bd7646a11001.png)
-
+![newplot(21)](https://user-images.githubusercontent.com/98134590/212782704-21dd0161-c8ab-409b-8ef2-bcaede38fb59.png)
 
 
 Graph 13: Ideal DAM – Dynamic Additive Multiplier (16 is best)
@@ -188,7 +186,7 @@ Graph 13: Ideal DAM – Dynamic Additive Multiplier (16 is best)
 
 
 Graph 14:  Ignition Timing
- ![newplot(10)](https://user-images.githubusercontent.com/98134590/212401342-a1ce38f2-3360-4646-ad95-c16b9c5c0e26.png)
+![newplot(26)](https://user-images.githubusercontent.com/98134590/212782731-d4c18057-2789-4932-a5d0-29153c70fd73.png)
 
 ### Speed Analysis Conclusion
 The main graph to reference for speed analysis is graph number 5. This is the graph that plots the averages for dataset 1 and 2, the main modification groupings that we are comparing. The graph clearly shows that dataset 2, or the Advanced timing group preformed better then dataset 1, aka the delayed timing group.
