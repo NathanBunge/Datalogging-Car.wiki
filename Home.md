@@ -189,7 +189,7 @@ Graph 14:  Ignition Timing
 ![newplot(26)](https://user-images.githubusercontent.com/98134590/212782731-d4c18057-2789-4932-a5d0-29153c70fd73.png)
 
 ### Speed Analysis Conclusion
-The main graph to reference for speed analysis is graph number 5. This is the graph that plots the averages for dataset 1 and 2, the main modification groupings that we are comparing. The graph clearly shows that dataset 2, or the Advanced timing group preformed better then dataset 1, aka the delayed timing group.
+The main graph to reference for speed analysis is graph number 5. This is the graph that plots the averages for dataset 1 and 2, the main modification groupings that I am comparing. The graph clearly shows that dataset 2, or the Advanced timing group preformed better then dataset 1, aka the delayed timing group.
 This supports our hypothesis that advancing the ignition timing of the engine will increase the speed at which the car accelerates. 
 
 ### Speed Analysis Discussion
@@ -197,7 +197,7 @@ The approach used was strong because it averaged many trial pulls for each datas
 One way to strengthen this test and conclusion would be to have more datasets with even more variation in timing. For example, I could have a dataset that has a DAM of 8. (Dataset 1 had DAM of 13, and Dataset 2 had a DAM of 16). A DAM of 8 would make the engine ignition timing even later then the other datasets. This would provide even more strength to the conclusion that advancing ignition timing speeds up the car because I could see a trend of ignition timing vs acceleration. 
 
 ### Speed Analysis Future
-The obvious next steps for the speed analysis would be to finish more modifications on the car and produce more data. This would allow us to make compare the effects of each modification, and then determine which is the best for speed. Unfortunately, as stated before, multiple uncontrollable circumstances prevented the car from both being modified and preforming pulls to get data. However, we still plan on doing these modifications in the future, and the code that was made to compare the pulls will be used to evaluate each modification’s effects.
+The obvious next steps for the speed analysis would be to finish more modifications on the car and produce more data. This would allow us to make compare the effects of each modification, and then determine which is the best for speed. Unfortunately, as stated before, multiple uncontrollable circumstances prevented the car from both being modified and preforming pulls to get data. However, I still plan on doing these modifications in the future, and the code that was made to compare the pulls will be used to evaluate each modification’s effects.
 
 ### Health Analysis Conclusion
 There was no hypothesis for the health portion of the graphs. I just wanted to make sure that none of the modifications made the car go out of ideal values. So, each of the health graphs are looked at for lines out of ideal values. 
@@ -214,8 +214,8 @@ One improvement that I want to make a scale from “good” to “bad”, instea
 
 ### Time Series Analysis
 I tracked rolling averages in graphs 6,7 and 8. A rolling average, sometimes referred to as a moving average, is a metric that calculates trends over short periods of time using a set of data. Specifically, it helps calculate trends when they might otherwise be difficult to detect. For instance, if your data set includes many points where the numbers shift up and down drastically, you might not see whether it trends up or down over time.
-We used these to see the graphs without as much variation from point to point. However, no new conclusions could be drawn from this, as the data is very similar to the averaged data that we already had.
-For data wrangling and filtering out pulls, we found it more accurate to use throttle position as a measurement for the start and end of pulls, instead of using a series matrix. The series matrix did not give us specific enough results which would allow us to identify where the pulls began and stopped. This is mainly due to the fact that for each drive the amount of time before executing the pull is different and hence the average RPM over that timeframe is going to display different trends for every drive.
+I used these to see the graphs without as much variation from point to point. However, no new conclusions could be drawn from this, as the data is very similar to the averaged data that I already had.
+For data wrangling and filtering out pulls, I found it more accurate to use throttle position as a measurement for the start and end of pulls, instead of using a series matrix. The series matrix did not give us specific enough results which would allow us to identify where the pulls began and stopped. This is mainly due to the fact that for each drive the amount of time before executing the pull is different and hence the average RPM over that timeframe is going to display different trends for every drive.
 
 ## Related Work
 This project does not have any related work that I am aware of. I referenced Cobb’s documentation on engine tuning to learn about ideal values for engine health, but they did not analyze graphs like I did. This means our solution is very unique, and I actually plan to continue using our program to test more modifications.
