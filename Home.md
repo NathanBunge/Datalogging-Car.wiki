@@ -2,7 +2,7 @@
 
 ## Abstract
 This project aims to compare both the performance increase and health effects of different modifications on a car. The data recorded while driving the car is input into our program, and graphs of the performance and health are the output. These graphs will give a clear indication to which modification provided the best increase in speed. Also, the graphs will help ensure that none of the modification are harmful to the car or engine. This report goes over inspiration for the project, problems that it aimed to solve, the implementation and code of the program, graphs that were produced, and conclusions that were drawn from the output.
-Note: We recommend reading through the glossary of terms first to familiarize yourself with any terms that are do not understand.
+Note: I recommend reading through the glossary of terms first to familiarize yourself with any terms that are do not understand.
 
 ## Introduction
 ### Motivation
@@ -45,18 +45,18 @@ This project will monitor each of the following parameters:
 * Wastegate Duty 
 
 ## Problem definitions
-**Record speed of car**: We need to find a way to accurately measure the speed of the car and save the data. This is important because just “feeling” the speed of the car is not accurate enough to compare speed changes.
+**Record speed of car**: Need to find a way to accurately measure the speed of the car and save the data. This is important because just “feeling” the speed of the car is not accurate enough to compare speed changes.
 
-**Record health of car**: We need to find a way to accurately measure the parameters listed earlier so that we can ensure that none of the modifications are harming the car or engine in any way.
+**Record health of car**: Need to find a way to accurately measure the parameters listed earlier to ensure that none of the modifications are harming the car or engine in any way.
 
-**Download data**: We need to download the speed and health data that we recorded so that we can use it in our program. 
-Wrangle speed data: We need to filter the data so that we can isolate pulls. This is important because we need to gauge pulls to compare the speed increase of the car
+**Download data**: Need to download the speed and health data that was recorded so that it can use it in our program. 
+Wrangle speed data: Need to filter the data in order to isolate pulls. This is important to gauge pulls to compare the speed increase of the car
 
-**Wrangle health data**: We need to process the health data and compare it to ideal ranges. This is so we can see if the car is healthy.
+**Wrangle health data**: Need to process the health data and compare it to ideal ranges. This is to see if the car is healthy.
 
-**Graph Speed data**: We need to graph our wrangled data to make it easy to see which modification affect the speed the most
+**Graph Speed data**: Need to graph our wrangled data to make it easy to see which modification affect the speed the most
 
-**Graph Health Data**: We need to graph the health data vs the ideal ranges to be able to easily see if and when the car is not functioning properly. 
+**Graph Health Data**: Need to graph the health data vs the ideal ranges to be able to easily see if and when the car is not functioning properly. 
 
  
 ## Solution Approach
@@ -193,39 +193,39 @@ The main graph to reference for speed analysis is graph number 5. This is the gr
 This supports our hypothesis that advancing the ignition timing of the engine will increase the speed at which the car accelerates. 
 
 ### Speed Analysis Discussion
-The approach we used was strong because we averaged many trial pulls for each dataset. We tried to control the greatest number of variables while testing, such as weight, location, hills, etc. Since we could not control every variable, multiple pulls were done on different days so that it would even out any outliers or uncontrollable variations caused by other conditions. This makes the averages for each dataset very strong, and therefore supports our conclusion very well.
-One way we could strengthen this test and conclusion would be to have more datasets with even more variation in timing. For example, we could have a dataset that has a DAM of 8. (Dataset 1 had DAM of 13, and Dataset 2 had a DAM of 16). A DAM of 8 would make the engine ignition timing even later then the other datasets. This would provide even more strength to the conclusion that advancing ignition timing speeds up the car because we could see a trend of ignition timing vs acceleration. 
+The approach used was strong because it averaged many trial pulls for each dataset. I tried to control the greatest number of variables while testing, such as weight, location, hills, etc. Since I could not control every variable, multiple pulls were done on different days so that it would even out any outliers or uncontrollable variations caused by other conditions. This makes the averages for each dataset very strong, and therefore supports our conclusion very well.
+One way to strengthen this test and conclusion would be to have more datasets with even more variation in timing. For example, I could have a dataset that has a DAM of 8. (Dataset 1 had DAM of 13, and Dataset 2 had a DAM of 16). A DAM of 8 would make the engine ignition timing even later then the other datasets. This would provide even more strength to the conclusion that advancing ignition timing speeds up the car because I could see a trend of ignition timing vs acceleration. 
 
 ### Speed Analysis Future
 The obvious next steps for the speed analysis would be to finish more modifications on the car and produce more data. This would allow us to make compare the effects of each modification, and then determine which is the best for speed. Unfortunately, as stated before, multiple uncontrollable circumstances prevented the car from both being modified and preforming pulls to get data. However, we still plan on doing these modifications in the future, and the code that was made to compare the pulls will be used to evaluate each modification’s effects.
 
 ### Health Analysis Conclusion
-There was no hypothesis for the health portion of the graphs. We just wanted to make sure that none of the modifications made the car go out of ideal values. So, each of the health graphs are looked at for lines out of ideal values. 
--  DAM: Dataset 1 had values outside of the ideal range. This was to be expected for this dataset, as this was exactly what we decided to change to modify the ignition timing. So this is not an issue.
-- Boost Error: Both datasets had values outside of ideal for Boost Error. We did not know about this before, and this has led to an ongoing investigation to what could be causing this to happen. Boost Error is the target boost minus the actual boost values. Graph 12 shows that about halfway through both pulls, the boost error starts to increase, eventually reaching a peak value of about 3. This means that halfway through the pull, target boost (the amount of boost that the car is supposed to be making) was not being met, so the car was making less boost then it was supposed to. Vacuum leaks, bad fuel injectors, failing turbo, and others could all be possible causes of this. 
+There was no hypothesis for the health portion of the graphs. I just wanted to make sure that none of the modifications made the car go out of ideal values. So, each of the health graphs are looked at for lines out of ideal values. 
+-  DAM: Dataset 1 had values outside of the ideal range. This was to be expected for this dataset, as this was exactly what I decided to change to modify the ignition timing. So this is not an issue.
+- Boost Error: Both datasets had values outside of ideal for Boost Error. I did not know about this before, and this has led to an ongoing investigation to what could be causing this to happen. Boost Error is the target boost minus the actual boost values. Graph 12 shows that about halfway through both pulls, the boost error starts to increase, eventually reaching a peak value of about 3. This means that halfway through the pull, target boost (the amount of boost that the car is supposed to be making) was not being met, so the car was making less boost then it was supposed to. Vacuum leaks, bad fuel injectors, failing turbo, and others could all be possible causes of this. 
 The rest of the graphs had values that were all inside the ideal range.
 
 ### Health Analysis Discussion
-The approach used for the health graphs was strong because, like the speed graphs, they were averaged from many pulls. Also, ideal ranges were researched from reputable sources so that we knew what is in range and what is not.
+The approach used for the health graphs was strong because, like the speed graphs, they were averaged from many pulls. Also, ideal ranges were researched from reputable sources so that I knew what is in range and what is not.
 One weak point for this approach is that only the values during the pull are analyzed. Ideally, you would also analyze regular driving to get a full picture of the health of the engine. For example, you might want to know the Air/Fuel Ratios of the engine at idle, because lean values at idle could strongly indicate a vacuum leak.
 
 ### Health Analysis Future
-One improvement that we want to make a scale from “good” to “bad”, instead of just a binary “in range” or “out of range”. This would give a lot more information to the user, as they could see if the values are close to being out of range, or if they are in the perfect spot. A prime example is Feedback Knock. Ideally, you want zero Feedback Knock, because this means the engine is not detecting any knock whatsoever. (Knock is very bad). However, documentation states that values from 0 to -4 of feedback knock is not catastrophic. Those values could indicate the engine detecting noise from other sources, such as road vibrations. However, they are still not as good as zero, and should be investigated to make sure that the engine is not producing actual knock. Values below -4 are almost certainly indicating actual engine knock. The improved graph would show values at 0 as green, values between 0 and -4 as yellow, and anything below -4 as red. This would provide a much for clear indication of the health of the engine.
+One improvement that I want to make a scale from “good” to “bad”, instead of just a binary “in range” or “out of range”. This would give a lot more information to the user, as they could see if the values are close to being out of range, or if they are in the perfect spot. A prime example is Feedback Knock. Ideally, you want zero Feedback Knock, because this means the engine is not detecting any knock whatsoever. (Knock is very bad). However, documentation states that values from 0 to -4 of feedback knock is not catastrophic. Those values could indicate the engine detecting noise from other sources, such as road vibrations. However, they are still not as good as zero, and should be investigated to make sure that the engine is not producing actual knock. Values below -4 are almost certainly indicating actual engine knock. The improved graph would show values at 0 as green, values between 0 and -4 as yellow, and anything below -4 as red. This would provide a much for clear indication of the health of the engine.
 
 ### Time Series Analysis
-We tracked rolling averages in graphs 6,7 and 8. A rolling average, sometimes referred to as a moving average, is a metric that calculates trends over short periods of time using a set of data. Specifically, it helps calculate trends when they might otherwise be difficult to detect. For instance, if your data set includes many points where the numbers shift up and down drastically, you might not see whether it trends up or down over time.
+I tracked rolling averages in graphs 6,7 and 8. A rolling average, sometimes referred to as a moving average, is a metric that calculates trends over short periods of time using a set of data. Specifically, it helps calculate trends when they might otherwise be difficult to detect. For instance, if your data set includes many points where the numbers shift up and down drastically, you might not see whether it trends up or down over time.
 We used these to see the graphs without as much variation from point to point. However, no new conclusions could be drawn from this, as the data is very similar to the averaged data that we already had.
 For data wrangling and filtering out pulls, we found it more accurate to use throttle position as a measurement for the start and end of pulls, instead of using a series matrix. The series matrix did not give us specific enough results which would allow us to identify where the pulls began and stopped. This is mainly due to the fact that for each drive the amount of time before executing the pull is different and hence the average RPM over that timeframe is going to display different trends for every drive.
 
 ## Related Work
-This project does not have any related work that we are aware of. We referenced Cobb’s documentation on engine tuning to learn about ideal values for engine health, but they did not analyze graphs like we did. This means our solution is very unique, and we actually plan to continue using our program to test more modifications.
+This project does not have any related work that I am aware of. I referenced Cobb’s documentation on engine tuning to learn about ideal values for engine health, but they did not analyze graphs like I did. This means our solution is very unique, and I actually plan to continue using our program to test more modifications.
 
 ## Conclusion
-The program that we made does a very good job of taking in data from the Accessport, processing that data, and producing graphs that you can use you easily see performance and health of a WRX. This could be a very useful program for car enthusiasts, yet it is unique and most likely one of a kind. We are very happy with the results of the program and the graphs that it outputs. 
+The program does a very good job of taking in data from the Accessport, processing that data, and producing graphs that you can use you easily see performance and health of a WRX. This could be a very useful program for car enthusiasts, yet it is unique and most likely one of a kind. I am very happy with the results of the program and the graphs that it outputs. 
 
-The only change we would make to this project would be more data. With more modifications and data, we could simply run the program with more csv files and see all the performance and health impacts of each modification. We plan on doing this in the future, however for this project report we do not have this data yet. So, for now, we can only conclude that advancing the ignition timing of the engine form a multiplier of 13 to 16 will make the car accelerate faster. It also has no impact on the car’s health that we know of.
+The only change I would make to this project would be more data. With more modifications and data, I could simply run the program with more csv files and see all the performance and health impacts of each modification. I plan on doing this in the future, however for this project report I do not have this data yet. So, for now, I can only conclude that advancing the ignition timing of the engine form a multiplier of 13 to 16 will make the car accelerate faster. It also has no impact on the car’s health that I know of.
 
-Another insight we gained from this project is that the current car is not making the mount of boost that it is supposed to be making at high RPM speeds. This is something of concern for the health of the car and will be investigated further.
+Another insight I gained from this project is that the current car is not making the mount of boost that it is supposed to be making at high RPM speeds. This is something of concern for the health of the car and will be investigated further.
 
 
 ## Sources Used
